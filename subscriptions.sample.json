@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "owner": "you@example.com",
+    "generated": "2026-01-15",
+    "source": "Gmail (himalaya) — [Gmail]/All Mail, scanned 14 months",
+    "currency": "USD",
+    "notes": "SAMPLE / FICTIONAL DATA. monthly_usd is the normalized monthly cost. cadence: monthly|annual|weekly|onetime. Amounts include tax where the receipt showed it. confidence: confirmed|estimate. in_total=true feeds the headline monthly/annual totals (confirmed recurring only)."
+  },
+  "active": [
+    {"service": "Mobile carrier (family lines)", "category": "Phone/Utility", "price_raw": "$118.00/mo", "cadence": "monthly", "monthly_usd": 118.00, "confidence": "confirmed", "in_total": true, "started": "pre-2025", "last_charge": "2026-01-11", "evidence": "Payment of $118.00 processed (consistent monthly)"},
+    {"service": "AI coding subscription (Pro)", "category": "AI/Software", "price_raw": "$99.00/mo", "cadence": "monthly", "monthly_usd": 99.00, "confidence": "confirmed", "in_total": true, "started": "2025-11", "last_charge": "2026-01-09", "evidence": "Monthly receipt $99.00"},
+    {"service": "Home internet (fiber)", "category": "Phone/Utility", "price_raw": "$70.00/mo", "cadence": "monthly", "monthly_usd": 70.00, "confidence": "confirmed", "in_total": true, "started": "pre-2025", "last_charge": "2026-01-08", "evidence": "Payment of $70.00 applied"},
+    {"service": "AI note-taker", "category": "AI/Software", "price_raw": "$8.99/wk ($9.71 w/tax)", "cadence": "weekly", "monthly_usd": 42.08, "confidence": "confirmed", "in_total": true, "started": "2025-12 (trial) -> converted", "last_charge": "2026-01-12", "evidence": "Trial converted to $8.99/week ($9.71 w/tax). ~$505/yr — easy to miss"},
+    {"service": "Device protection plan", "category": "Insurance/Protection", "price_raw": "$21.99/mo", "cadence": "monthly", "monthly_usd": 21.99, "confidence": "confirmed", "in_total": true, "started": "2025-12", "last_charge": "2026-01-02", "evidence": "Welcome to monthly protection plan $21.99"},
+    {"service": "LLM assistant (consumer)", "category": "AI/Software", "price_raw": "$20.00/mo", "cadence": "monthly", "monthly_usd": 20.00, "confidence": "confirmed", "in_total": true, "started": "2025-10", "last_charge": "2026-01-09", "evidence": "Monthly receipt $20.00"},
+    {"service": "VPN", "category": "AI/Software", "price_raw": "$13.99/mo", "cadence": "monthly", "monthly_usd": 13.99, "confidence": "confirmed", "in_total": true, "started": "pre-2025", "last_charge": "2026-01-05", "evidence": "Plus 1-month subscription, total $13.99; auto-renews"},
+    {"service": "Cloud storage (2TB)", "category": "AI/Software", "price_raw": "$9.99/mo ($10.80 w/tax)", "cadence": "monthly", "monthly_usd": 10.80, "confidence": "confirmed", "in_total": true, "started": "pre-2025", "last_charge": "2026-01-06", "evidence": "Cloud storage 2TB $9.99 + tax = $10.80"},
+    {"service": "Cloud infra (usage-based)", "category": "AI/Software", "price_raw": "~$9.42/mo", "cadence": "monthly", "monthly_usd": 9.42, "confidence": "confirmed", "in_total": true, "started": "2025-12", "last_charge": "2026-01-09", "evidence": "Received $9.42 payment (usage-based, varies)"},
+    {"service": "Laptop care plan (monthly)", "category": "Insurance/Protection", "price_raw": "$6.99/mo", "cadence": "monthly", "monthly_usd": 6.99, "confidence": "confirmed", "in_total": true, "started": "2025-12", "last_charge": "2026-01-04", "evidence": "Welcome to monthly care plan $6.99"},
+    {"service": "Breathwork app", "category": "Health/Wellness", "price_raw": "$5.99/mo ($6.48 w/tax)", "cadence": "monthly", "monthly_usd": 6.48, "confidence": "confirmed", "in_total": true, "started": "pre-2025", "last_charge": "2026-01-23", "evidence": "Monthly $5.99 + tax = $6.48"},
+    {"service": "Writing app", "category": "AI/Software", "price_raw": "$6.00/mo", "cadence": "monthly", "monthly_usd": 6.00, "confidence": "confirmed", "in_total": true, "started": "2023", "last_charge": "2026-01-18", "evidence": "Monthly receipt $6.00 (long-standing)"},
+    {"service": "Meditation app", "category": "Health/Wellness", "price_raw": "$39.99/yr", "cadence": "annual", "monthly_usd": 3.33, "confidence": "confirmed", "in_total": true, "started": "pre-2025", "last_charge": "2025-12-25", "evidence": "Premium $39.99 paid (annual)"}
+  ],
+  "active_amount_unconfirmed": [
+    {"service": "Online community / course", "category": "Education/Community", "price_raw": "$999.00 (annual? or one-time)", "cadence": "annual?", "monthly_usd": 83.25, "confidence": "estimate", "in_total": false, "started": "2025-12", "evidence": "Membership charged $999.00. Cadence not stated — VERIFY if it recurs annually."},
+    {"service": "Video streaming (premium)", "category": "Health/Wellness", "price_raw": "~$13.99-15.49/mo", "cadence": "monthly", "monthly_usd": 13.99, "confidence": "estimate", "in_total": false, "started": "pre-2025", "evidence": "Active (price-update emails) but NO charge in inbox — billed outside this account. VERIFY."},
+    {"service": "Retail membership", "category": "Health/Wellness", "price_raw": "~$139/yr (or $14.99/mo)", "cadence": "annual", "monthly_usd": 11.58, "confidence": "estimate", "in_total": false, "started": "pre-2025", "evidence": "Active (member benefits used) but no membership charge in inbox. VERIFY."},
+    {"service": "Audiobook membership", "category": "Health/Wellness", "price_raw": "~$14.95/mo or annual", "cadence": "monthly", "monthly_usd": 14.95, "confidence": "estimate", "in_total": false, "started": "pre-2025", "evidence": "Active membership (credits banked); billed elsewhere, amount not in inbox. VERIFY plan."},
+    {"service": "Dev agent platform", "category": "AI/Software", "price_raw": "unknown (paid invoice)", "cadence": "unknown", "monthly_usd": 0.0, "confidence": "estimate", "in_total": false, "started": "2025-12", "evidence": "Payment received for invoice; amount rendered as image, not in email text. VERIFY."},
+    {"service": "Business registered-agent service", "category": "Business", "price_raw": "~$125/yr (typical)", "cadence": "annual", "monthly_usd": 10.42, "confidence": "estimate", "in_total": false, "started": "2025-12", "evidence": "New service + included domain. Amount not in email. VERIFY."}
+  ],
+  "free_trials_watch": [
+    {"service": "Music streaming", "trial_started": "2025-12-17", "converts": "~2026-03-15", "then": "~$10.99/mo", "note": "90 days FREE — cancel before mid-March to avoid charge"},
+    {"service": "Team chat (Pro)", "trial_started": "2026-01-05", "converts": "~2026-02-04", "then": "~$8.75/user/mo", "note": "30-day free trial"},
+    {"service": "Meeting recorder", "trial_started": "2026-01-02", "converts": "varies", "then": "paid plan", "note": "trial started"}
+  ],
+  "recently_ended_or_lapsed": [
+    {"service": "Anime channel A (via streaming add-on)", "status": "ended", "date": "2026-01-01"},
+    {"service": "Anime channel B (via streaming add-on)", "status": "ended", "date": "2026-01-03"},
+    {"service": "Workflow automation cloud", "status": "trial ended", "date": "2025-12-22"},
+    {"service": "Privacy email/VPN suite", "status": "lapsing — payment failing for months; 'action required'", "date": "2026-01-08", "was": "$4.99/mo"},
+    {"service": "Browser IDE", "status": "likely lapsed (no billing in 5+ months)", "date": "2025-08-16"},
+    {"service": "E-book unlimited", "status": "cancelled", "date": "2024-11-16"}
+  ],
+  "other_recurring_payments_not_subscriptions": [
+    {"service": "Medical billing portal — payment plan", "note": "Recurring 'payment is due soon' notices. Not a service subscription; amount not in email."}
+  ],
+  "large_one_time_purchases": [
+    {"service": "High-ticket coaching / community", "amount": "$2,997", "date": "2025-12-18", "note": "Likely one-time (VERIFY if installment plan)."}
+  ]
+}

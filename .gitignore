@@ -1,0 +1,21 @@
+# Your real data + generated artifacts — NEVER commit these
+subscriptions.json
+SUBSCRIPTIONS.md
+subscriptions.html
+preview.png
+
+# Allow the curated demo assets
+!subscriptions.sample.json
+!docs/sample-dashboard.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
